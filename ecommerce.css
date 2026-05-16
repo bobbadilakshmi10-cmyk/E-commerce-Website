@@ -1,0 +1,22 @@
+.herosection img{
+    height:19rem;
+}
+.products img{
+    width:100%;
+    aspect-ratio: 3/3;
+    font-size: 20px;
+
+}
+.products h4{
+    color:green;
+    font-weight: lighter;
+    font-size: 20px;
+}
+.footer{
+    background-color: #00c853;
+}
+.footer h5,.footer p{
+    color:white;
+
+
+}
